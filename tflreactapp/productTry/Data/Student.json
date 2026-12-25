@@ -1,0 +1,114 @@
+[
+  {
+    "StudentId": 1,
+    "StudentName": "Amit Sharma",
+    "Age": 22,
+    "Course": "MCA",
+    "City": "Pune"
+  },
+  {
+    "StudentId": 2,
+    "StudentName": "Priya Patil",
+    "Age": 23,
+    "Course": "BCA",
+    "City": "Mumbai"
+  },
+  {
+    "StudentId": 3,
+    "StudentName": "Rahul More",
+    "Age": 21,
+    "Course": "MCA",
+    "City": "Aurangabad"
+  },
+  {
+    "StudentId": 4,
+    "StudentName": "Sneha Jadhav",
+    "Age": 22,
+    "Course": "BSc Computer Science",
+    "City": "Nashik"
+  },
+  {
+    "StudentId": 5,
+    "StudentName": "Akash Pawar",
+    "Age": 24,
+    "Course": "MCA",
+    "City": "Jalna"
+  },
+  {
+    "StudentId": 6,
+    "StudentName": "Pooja Shinde",
+    "Age": 21,
+    "Course": "BCA",
+    "City": "Pune"
+  },
+  {
+    "StudentId": 7,
+    "StudentName": "Vikas Kulkarni",
+    "Age": 23,
+    "Course": "MCA",
+    "City": "Nagpur"
+  },
+  {
+    "StudentId": 8,
+    "StudentName": "Neha Deshmukh",
+    "Age": 22,
+    "Course": "BSc Computer Science",
+    "City": "Kolhapur"
+  },
+  {
+    "StudentId": 9,
+    "StudentName": "Sagar Gaikwad",
+    "Age": 25,
+    "Course": "MCA",
+    "City": "Satara"
+  },
+  {
+    "StudentId": 10,
+    "StudentName": "Kavita Chavan",
+    "Age": 21,
+    "Course": "BCA",
+    "City": "Latur"
+  },
+  {
+    "StudentId": 0,
+    "StudentName": "",
+    "Age": 90,
+    "Course": "bca",
+    "City": "robotix"
+  },
+  {
+    "StudentId": 5,
+    "StudentName": "Nikita ",
+    "Age": 90,
+    "Course": "bca",
+    "City": "robotix"
+  },
+  {
+    "StudentId": 11,
+    "StudentName": "Rutuja ",
+    "Age": 23,
+    "Course": "Mca",
+    "City": "robotix"
+  },
+  {
+    "StudentId": 12,
+    "StudentName": "shhs",
+    "Age": 34,
+    "Course": "BTech",
+    "City": "jalna"
+  },
+  {
+    "StudentId": 13,
+    "StudentName": "sachin",
+    "Age": 56,
+    "Course": "BTech",
+    "City": "bhokardan"
+  },
+  {
+    "StudentId": 14,
+    "StudentName": "rupali",
+    "Age": 78,
+    "Course": "MCA",
+    "City": "pune"
+  }
+]
