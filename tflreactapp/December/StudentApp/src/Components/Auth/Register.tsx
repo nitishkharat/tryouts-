@@ -15,7 +15,7 @@ function Register(){
     const [email, setEmail] =useState('');
     const[password, setPassword] = useState('');
 
-    const handleRegister = (event) => {
+    const handleRegister = (event: FormEvent<HTMLFormElement>) => {
         event.preventDefault();
     
          if (!username.trim() || !name.trim() || !email.trim() || !password.trim())

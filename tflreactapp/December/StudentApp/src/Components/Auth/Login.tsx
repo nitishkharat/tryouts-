@@ -13,7 +13,7 @@ function Login() {
 
     const [status, setStatus] = useState(false);
 
-    const handleLogin = (event) => {
+    const handleLogin = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     
     const credential = {
